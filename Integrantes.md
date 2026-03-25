@@ -1,1 +1,1 @@
-María Alejandra Ortega García, Equipo: N, Dato curioso: Café frio 
+María Alejandra Ortega García, Equipo: N, Dato curioso: Café frio y chocolate :)
